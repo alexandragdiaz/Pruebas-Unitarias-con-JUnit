@@ -34,7 +34,7 @@ public class DirectorioTrabajadores {
         }
     }
 
-    // Método para calcular promedio
+    // Metodo para calcular promedio
     public static void calcularPromedio() {
         double suma = 0;
 
